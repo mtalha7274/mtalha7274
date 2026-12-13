@@ -2,15 +2,25 @@
 
 # Talha Ashraf
 
-**Flutter & NestJS Developer**
+**Flutter · NestJS · React · AI products**
 
-I build complete mobile products, app and backend, from scratch to production.
+I build complete products, mobile apps, web apps and their backends, from scratch to production.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talha-ashraf-38702a213)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=Medium&logoColor=white)](https://medium.com/@mtalha7274)
 [![Studio](https://img.shields.io/badge/Pocket_Micros-FF6B35?style=flat&logoColor=white)](https://pocketmicros.com)
+[![OrngPages](https://img.shields.io/badge/OrngPages-FF5A1F?style=flat&logoColor=white)](https://orngpages.com)
 
 </div>
+
+---
+
+## 🚀 Now building
+
+| Product | What it does | Stack | Links |
+|---|---|---|---|
+| **OrngPages** | Open-source AI website builder: describe your business in a chat and get a working website, with your own domain, leads and analytics | TypeScript, NestJS, React, PostgreSQL, Redis | [Website](https://orngpages.com) · [GitHub](https://github.com/mtalha7274/orngpages) |
+| **OrngBot** | A chat assistant for any website: it learns your site, answers visitors and passes on what it can't answer as leads | TypeScript, NestJS, React | [Open App](https://bot.orngpages.com) |
 
 ---
 
@@ -28,17 +38,24 @@ I build complete mobile products, app and backend, from scratch to production.
 
 ---
 
-## 🎯 Open Source on pub.dev
+## 🎯 Open Source
+
+| Project | Description | Stack |
+|---|---|---|
+| [**orngpages**](https://github.com/mtalha7274/orngpages) | The AI website builder behind OrngPages. Self-host it with Docker (Apache 2.0) | TypeScript |
+| [**AnyHDR**](https://github.com/mtalha7274/AnyHDR) | Brighter, more vivid games on any graphics card: real HDR on HDR monitors, an HDR-like look on normal ones, without modding the game | Rust |
+
+### Flutter packages on pub.dev
 
 > Most developers use packages. I build them.
 
-| Package | Description | Likes |
-|---|---|:---:|
-| [**mention_tag_text_field**](https://pub.dev/packages/mention_tag_text_field) | Adds @mention and #tag support to any Flutter TextField | ⭐ 31 |
-| [**flutter_ruler_slider**](https://pub.dev/packages/flutter_ruler_slider) | Customizable ruler slider with snapping and tick styling | ⭐ 2 |
-| [**api_repo**](https://pub.dev/packages/api_repo) | Pluggable API caching layer with configurable cache policies | ⭐ 1 |
-| [**cached_future_builder_plus**](https://pub.dev/packages/cached_future_builder_plus) | FutureBuilder extended with intelligent caching | ⭐ 2 |
-| [**flutter_poster_toolkit**](https://pub.dev/packages/flutter_poster_toolkit) | Flutter package for creating posters and flyers | ⭐ 2 |
+| Package | Description | Likes | Links |
+|---|---|:---:|---|
+| **mention_tag_text_field** | Adds @mention and #tag support to any Flutter TextField | ⭐ 31 | [pub.dev](https://pub.dev/packages/mention_tag_text_field) · [GitHub](https://github.com/mtalha7274/mention_tag_text_field) |
+| **flutter_ruler_slider** | Customizable ruler slider with snapping and tick styling | ⭐ 2 | [pub.dev](https://pub.dev/packages/flutter_ruler_slider) · [GitHub](https://github.com/mtalha7274/flutter_ruler_slider) |
+| **api_repo** | Pluggable API caching layer with configurable cache policies | ⭐ 1 | [pub.dev](https://pub.dev/packages/api_repo) · [GitHub](https://github.com/mtalha7274/api_repo) |
+| **cached_future_builder_plus** | FutureBuilder extended with intelligent caching | ⭐ 2 | [pub.dev](https://pub.dev/packages/cached_future_builder_plus) · [GitHub](https://github.com/mtalha7274/cached_future_builder_plus) |
+| **flutter_poster_toolkit** | Flutter package for creating posters and flyers | ⭐ 2 | [pub.dev](https://pub.dev/packages/flutter_poster_toolkit) · [GitHub](https://github.com/mtalha7274/flutter_poster_toolkit) |
 
 ---
 
@@ -47,10 +64,12 @@ I build complete mobile products, app and backend, from scratch to production.
 ```
 Mobile      Flutter · Dart
 Backend     NestJS · Node.js · FastAPI · Django
-Database    Supabase · Firebase
+Database    PostgreSQL · Redis · Supabase · Firebase
 Real-time   WebSockets · gRPC · Live Location
-AI          OpenAI API
-Web         React · TypeScript · HTML · CSS · JS
+AI          OpenAI API · OpenRouter · Vercel AI SDK
+Web         React · TypeScript · Tailwind CSS · HTML · CSS · JS
+Systems     Rust
+DevOps      Docker · GitHub Actions
 ```
 
 ---
